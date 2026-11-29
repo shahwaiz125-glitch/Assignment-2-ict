@@ -1,0 +1,16 @@
+ANS 1-
+ A computer network is a group of two or more computers, servers or printers etc connected to communicate and share data, resources . They can be connected wirelessly or wired. Devices use sharing protocols and hardware like router , switch or server to share data.
+
+
+ANS 2-
+1- PAN: covers only a short range
+Personal area network is used as a personal network as it has a very short range(1-10m). It uses technologies like Bluetooth , usb or nfc one example of it is sharing files between a laptop and a smartphone.
+
+2- MAN: covers a city range
+Metropolian area network can be used for a city or a large town (5-50km) . It works by connecting multiple local networks commonly uses fiber optic cables. One example of it is city wide isp networks.
+
+3-WAN: covers globally
+Wide area network can be used for countries or continents by connecting many smaller networks. Uses satellites or leased lines. One example of it is the internet.
+
+ANS 3-
+on cisco packet tracer
